@@ -43,4 +43,4 @@ Figures go stale quickly. Confirm rents, fees, wages and competitor status befor
 
 ## Expert-agent roster
 
-The full advisory team (27 agents: 25 domain experts, an orchestrator and a meta agent) and the 39 shared skills, with the agents that use each one, are in **[expert-roster.md](expert-roster.md)**. They are built as Claude Code subagents in `.claude/agents/` and skills in `.claude/skills/`. See the root `CLAUDE.md` for how to use the team, and **[how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md)** for example prompts.
+The full advisory team (27 agents: 25 domain experts, an orchestrator and a meta agent) and the 39 shared skills, with the agents that use each one, are in **[expert-roster.md](expert-roster.md)**. They are built as Claude Code subagents in `.claude/agents/` and skills in `.claude/skills/`. See the root `CLAUDE.md` for how to use the team, **[how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md)** for example prompts, and **[agent-brains.md](agent-brains.md)** for each agent's model, name and personality. Each agent's own documents go in `knowledge/<agent-name>/`.

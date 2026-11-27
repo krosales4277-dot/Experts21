@@ -23,6 +23,8 @@ KNOWN_AGENT_FIELDS = {"name", "description", "tools", "disallowedTools", "model"
 KNOWN_SKILL_FIELDS = {"name", "description", "when_to_use", "argument-hint", "arguments", "disable-model-invocation",
     "user-invocable", "allowed-tools", "disallowed-tools", "model", "effort", "context", "agent", "background",
     "hooks", "paths", "shell", "metadata", "license", "compatibility"}
+MODELS = {"opus", "sonnet", "haiku", "fable", "inherit"}
+persona_names = {}
 COLORS = {"red", "blue", "green", "yellow", "purple", "orange", "pink", "cyan"}
 
 errors, warnings = [], []
@@ -92,6 +94,18 @@ for f in sorted(os.listdir(AGENTS_DIR)) if os.path.isdir(AGENTS_DIR) else []:
     for core in ("research-library-navigation", "web-research-verification"):
         if core not in sk: warn(f"{p}: does not preload core skill '{core}'")
     if len(body.strip()) < 200: warn(f"{p}: system prompt looks very short")
+    model = str(fm.get("model", "")).strip()
+    if not model: err(f"{p}: missing model (opus / sonnet / haiku)")
+    elif model not in MODELS and not model.startswith("claude-"): err(f"{p}: unrecognized model '{model}'")
+    if f"knowledge/{name}/" not in body: err(f"{p}: prompt does not tell the agent to read knowledge/{name}/")
+    if "## Personality" not in body: err(f"{p}: missing Personality section")
+    m = re.search(r"Your name is \*\*([^*]+)\*\*", body)
+    if not m: err(f"{p}: missing 'Your name is **Name**'")
+    else:
+        if m.group(1) in persona_names: err(f"{p}: first name '{m.group(1)}' already used by {persona_names[m.group(1)]}")
+        persona_names[m.group(1)] = name
+    if not os.path.isfile(os.path.join(ROOT, "knowledge", name, "README.md")):
+        err(f"{p}: missing knowledge/{name}/README.md")
     agents[name] = fm
 
 # ---- team-level checks ----
@@ -113,6 +127,9 @@ def must_mention(path, label):
 must_mention(os.path.join(ROOT, "docs", "expert-roster.md"), "docs/expert-roster.md")
 must_mention(os.path.join(ROOT, "CLAUDE.md"), "CLAUDE.md")
 must_mention(os.path.join(SKILLS_DIR, "expert-routing", "SKILL.md"), "expert-routing skill")
+must_mention(os.path.join(ROOT, "docs", "agent-brains.md"), "docs/agent-brains.md")
+must_mention(os.path.join(ROOT, "knowledge", "README.md"), "knowledge/README.md")
+if not os.path.isfile(os.path.join(ROOT, "knowledge", "shared", "README.md")): err("missing knowledge/shared/README.md")
 
 orch = agents.get("orchestrator")
 if orch:

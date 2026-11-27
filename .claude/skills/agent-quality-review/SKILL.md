@@ -14,6 +14,9 @@ description: "Evaluate and improve existing expert agents and skills: test them 
 | Actionability | Procedures and output formats are concrete |
 | Concision | No padding; skill body well under 500 lines |
 | Wiring | Agent preloads the skills its work needs; routing table up to date |
+| Brain fit | `model` matches the work (opus judgment / sonnet specialist / haiku lookups); haiku agents escalate judgment |
+| Knowledge use | Agent reads `knowledge/<agent-name>/` and `knowledge/shared/` first and tags [Internal] facts |
+| Persona | Distinct name and voice that help rather than distract; rules unaffected |
 
 ## Procedure
 1. Run `python3 .claude/skills/agent-and-skill-authoring/scripts/validate_team.py` for structural issues.

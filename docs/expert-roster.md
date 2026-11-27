@@ -192,4 +192,6 @@ S01 and S02 are core skills that every agent preloads. The rest are shared speci
 - **Orchestration:** `orchestrator` routes questions (using `expert-routing`), briefs experts with self-contained tasks, cross-checks conflicts and synthesizes one answer. `engagement-lead` is the strategic partner for the overall plan and go/no-go calls.
 - **Shared conventions:** Every agent cites sources and keeps the `[Sourced]` / `[Mixed]` / `[Estimate]` tags, and answers in the Expert Report format in `CLAUDE.md`.
 - **Not legal or tax advice:** `tax-accounting-advisor`, `regulatory-permitting`, `business-attorney` and `hr-employment-advisor` flag items for a licensed Florida attorney or CPA.
+- **Brains, names & personalities:** each agent's model (opus / sonnet / haiku) and persona are in [agent-brains.md](agent-brains.md).
+- **Knowledge folders:** each agent reads `knowledge/<agent-name>/` and `knowledge/shared/` before every answer. See [`knowledge/README.md`](../knowledge/README.md).
 - **Maintenance:** `agent-architect` keeps this file, `expert-routing` and `CLAUDE.md` in sync, and runs `.claude/skills/agent-and-skill-authoring/scripts/validate_team.py`.

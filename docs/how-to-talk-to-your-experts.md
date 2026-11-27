@@ -80,6 +80,8 @@ Each of these touches several domains, so the orchestrator has to coordinate exp
 **Why it needs coordination:** the reserve depends on the sales dip and the revenue offsets, and the starter and insurance plans have to match the staffing and closure policy.
 
 ## Tips for better answers
+- **Give experts your documents:** drop real quotes, leases, survey data or decisions into `knowledge/<agent-name>/` (or `knowledge/shared/` for everyone). Agents read their folder before every answer and tag those facts **[Internal]**.
+- **Use their names if you like:** "Ask Eleanor (cfo-financial-modeler) …". The full cast is in [agent-brains.md](agent-brains.md).
 - **Give the facts you know:** square footage, neighborhood, rent, budget, opening date, menu. Experts use these instead of the research's generic assumptions.
 - **Say what you need back:** a number, a recommendation, a plan, a draft (lease redlines, an Instagram calendar, a P&L).
 - **Ask for a deliverable** when you want something to keep. Agents save files under `work/<agent-name>/`.

@@ -15,7 +15,9 @@ description: "Condense findings from several experts into a clear recommendation
 
 ## Synthesis rules
 - Reconcile numbers: if two experts used different rent or sales assumptions, pick one with stated reasoning, or show both.
-- Keep the weakest evidence tag when combining figures (Sourced + Estimate → Estimate).
+- Keep the weakest evidence tag when combining figures (Sourced + Estimate → Estimate). Firm [Internal] documents (signed or quoted) rank with Sourced; [Internal] drafts and notes rank with Mixed.
+- Prefer [Internal] facts from `knowledge/` over general `docs/` research for project-specific numbers, and say when they differ.
+- Refer to experts by name and agent, e.g. "Eleanor (cfo-financial-modeler)".
 - Lead with what the consultant must decide. Cut process narration.
 - Name which expert each key point came from.
 - Flag items that need a licensed attorney or CPA.
