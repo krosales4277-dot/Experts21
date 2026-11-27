@@ -41,6 +41,6 @@ Figures go stale quickly. Confirm rents, fees, wages and competitor status befor
 5. **Labor is overnight, skilled and getting more expensive.** Florida's minimum wage reached $15/hr on 2026-09-30. Miami bakers averaged about $16–18/hr in BLS data, and a skilled head baker costs well above that.
 6. **Main risks:** rent and lease terms, the summer slowdown, hurricanes and power loss (protect the starter), heat and humidity affecting fermentation, insurance costs, input price swings, and losing on brand to established players.
 
-## Suggested expert-agent roster
+## Expert-agent roster
 
-The research maps to these roles: Market & Customer Analyst, Competitive Strategist, Finance/CFO (startup and operating model), Regulatory & Permitting Specialist, Real Estate/Site Selection, Head Baker/Operations, HR & Staffing, Marketing & Brand, Risk & Insurance.
+The full advisory team (25 roles, each with a one-line job description) and the 36 shared skills, with the agents that use each one, are in **[expert-roster.md](expert-roster.md)**.
