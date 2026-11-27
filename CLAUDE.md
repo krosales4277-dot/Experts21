@@ -34,6 +34,7 @@ Each agent's one-line job, primary docs and preloaded skills are in `docs/expert
 - **Ask one expert:** name it or @-mention it, e.g. `Use the head-baker subagent to adapt our country loaf schedule for August`.
 - **Run a whole session as the orchestrator:** `claude --agent orchestrator`. In this mode its `Agent(...)` allowlist restricts it to the expert team.
 - **Grow or fix the team:** `/improve-team <request>` runs `agent-architect`, e.g. `/improve-team add a kosher certification advisor`. With no request it runs a quality review.
+- **Example prompts:** `docs/how-to-talk-to-your-experts.md`
 - **Validate after any change to agents or skills:** `python3 .claude/skills/agent-and-skill-authoring/scripts/validate_team.py`
 
 ## Rules for every agent
