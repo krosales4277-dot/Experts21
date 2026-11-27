@@ -12,6 +12,8 @@ This project is a team of AI expert advisors that helps a consultant plan and la
 | `knowledge/` | One folder per agent (`knowledge/<agent-name>/`) plus `knowledge/shared/` for the consultant's own documents. Agents read them before every answer |
 | `docs/agent-brains.md` | Each agent's model (opus / sonnet / haiku), and why, plus its name, voice and working style |
 | `work/` | Where agents save models, drafts and other deliverables (created on demand) |
+| `web/` | React chat app for the team (sidebar, chat, "Ask the whole team") with Netlify Functions calling the Claude API. Deploy guide: `web/README.md`; build settings: root `netlify.toml` |
+| `sdk/` | Agent SDK command-line script to ask one agent a question (`sdk/README.md`) |
 
 ## The team
 | Domain | Agents |
